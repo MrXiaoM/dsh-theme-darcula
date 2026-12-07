@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Darcula theme",
+    "description": "Gives DSH a classic JetBrains-style workbench with square panels, a docked composer, and compact controls. Once enabled, choose Light, Dark, or System under Settings → General → Appearance. Disable the bundle to restore the original look."
+  }
+}
