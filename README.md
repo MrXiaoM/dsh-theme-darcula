@@ -1,5 +1,8 @@
 # Darcula for DeepSeek Harness
 
+<img width="1163" height="766" alt="image" src="https://github.com/user-attachments/assets/cc293977-2102-46dc-a724-e2deaaa2cdfc" />
+
+
 让 DeepSeek Harness 的界面更像经典 JetBrains IDE。深色采用 Darcula 的石墨灰界面与低饱和蓝色；浅色采用与之配套的 IntelliJ Light 风格。两套模式共享同一套组件造型，不只是替换背景色。
 
 | 区域 | 样式变化 |
